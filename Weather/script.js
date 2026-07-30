@@ -1,5 +1,5 @@
 
-const apikey = "8e2e3b04406eb8adc8a5334600d2642f";
+const apikey = "";
 const apiurl = "";
 
 
